@@ -1,1 +1,4 @@
-1.0.0
+{
+  "version": "1.1.0",
+  "changelog": "• Added bots (Experimental)\n• Added mobile text chat\n• Added PC and Mobile player icons\n• Improved spectator mode\n• Improved collision detection\n• Improved bot behavior\n• Performance improvements\n• Various bug fixes"
+}
